@@ -16,6 +16,6 @@ A2-B1 Deutsch Hören || Lingo Dots Deutsch
 B1+ Niveau Geschichten mit Perfekt  
 Short Stories in German for Intermediate Learners - Olly Richards  
 B2 Niveau Geschichten mit Perfekt  
-Youtube Channels: @judithebarthomeuf, @deutschmitlara, @naturalfluentgerman.  
-B2-C1 Deutsch Lesen || Lingo Dots Deutsch. 
-B1-B2 Deutsch Hören || Lingo Dots Deutsch. 
+Some Youtube Channels for Listening Exercises: @judithebarthomeuf, @deutschmitlara, @naturalfluentgerman  
+B2-C1 Deutsch Lesen || Lingo Dots Deutsch  
+B1-B2 Deutsch Hören || Lingo Dots Deutsch  
