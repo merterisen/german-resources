@@ -1,4 +1,4 @@
-⁸## Daily
+## Daily
 Anki A1-A2-B1
 
 ## Path
