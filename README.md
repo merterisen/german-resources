@@ -18,9 +18,8 @@ Short Stories in German for Intermediate Learners - Olly Richards
 B2 Niveau Geschichten mit Perfekt  
 B2-C1 Deutsch Lesen || Lingo Dots Deutsch  
 B1-B2 Deutsch Hören || Lingo Dots Deutsch  
-Tote Mädchen lügen nicht  
-Tschick  
-
+Tote Mädchen lügen nicht - Jay Asher  
+Tschick - Wolfgang Herrndorf  
 
 
 
